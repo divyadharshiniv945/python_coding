@@ -1322,19 +1322,19 @@
 #    for j in range(0,1):
 #          print(i*'*')  
 
-num=6
-for i in range(0,num):
-    for j in range(0,num-i):
-        print(end=" ")
-    for j in range(0,1+i):
-        print("*",end=" ")
-    print()
-for i in range(num,-1,-1):
-    for j in range(0,num-i):
-        print(end=" ")
-    for j in range(0,1+i):
-        print("*",end=" ")
-    print()
+# num=6
+# for i in range(0,num):
+#     for j in range(0,num-i):
+#         print(end=" ")
+#     for j in range(0,1+i):
+#         print("*",end=" ")
+#     print()
+# for i in range(num,-1,-1):
+#     for j in range(0,num-i):
+#         print(end=" ")
+#     for j in range(0,1+i):
+#         print("*",end=" ")
+#     print()
 
 
 
