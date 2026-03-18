@@ -1,0 +1,4 @@
+customer_id,name,email,signup_date,is_premium
+101,Alice,alice@gmail.com,2023-01-01,TRUE
+102,Bob,bob@yahoo.com,2023-03-15,FALSE
+103,Charlie,charlie@outlook.com,203-04-05,TRUE

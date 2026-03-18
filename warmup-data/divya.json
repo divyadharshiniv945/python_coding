@@ -1,0 +1,9 @@
+[
+  { "day": "monday", "name": "sharon", "price": 199 },
+  { "day": "tuesday", "name": "bharathy", "price": 300 },
+  { "day": "wednesday", "name": "vedagiri", "price": 400 },
+  { "day": "thrusday", "name": "divya", "price": 500 },
+  { "day": "friday", "name": "vicky", "price": 300 },
+  { "day": "saturday", "name": "usha", "price": 250 },
+  { "day": "sunday", "name": "tamil priyan", "price": 350 }
+]
